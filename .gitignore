@@ -52,3 +52,6 @@ reports/
 # credenciais de teste locais (nunca versionar)
 *claude-test*
 *test-creds*
+
+# Config do guarda TDD: versionada apesar do *.json acima
+!.claude/tdd-guard.json
